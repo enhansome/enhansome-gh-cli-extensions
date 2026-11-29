@@ -150,7 +150,7 @@
             "open_issues": 116,
             "owner": "dlvhdr",
             "repo": "gh-dash",
-            "stars": 12777,
+            "stars": 12779,
             "topics": [
               "bubbles",
               "bubbletea",
@@ -209,8 +209,8 @@
             "id": 416855086,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-23T20:22:27Z",
-            "open_issues": 215,
+            "last_commit": "2026-11-29T01:28:12Z",
+            "open_issues": 219,
             "owner": "github",
             "repo": "gh-gei",
             "stars": 485,
@@ -236,7 +236,7 @@
             "open_issues": 10,
             "owner": "Link-",
             "repo": "gh-token",
-            "stars": 427,
+            "stars": 428,
             "topics": [
               "actions",
               "apps",
@@ -1119,8 +1119,8 @@
             "id": 1040640161,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:43:02Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T07:02:17Z",
+            "open_issues": 3,
             "owner": "suree33",
             "repo": "gh-pr-todo",
             "stars": 1,
@@ -1225,7 +1225,7 @@
             "open_issues": 50,
             "owner": "github",
             "repo": "gh-classroom",
-            "stars": 126,
+            "stars": 127,
             "topics": [
               "gh-extension"
             ]
@@ -2255,7 +2255,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:52:28.813Z",
+    "last_updated": "2026-11-29T03:53:03.803Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of github cli extensions.",
