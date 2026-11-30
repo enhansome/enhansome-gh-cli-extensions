@@ -147,10 +147,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-21T08:08:54Z",
-            "open_issues": 116,
+            "open_issues": 117,
             "owner": "dlvhdr",
             "repo": "gh-dash",
-            "stars": 12779,
+            "stars": 12781,
             "topics": [
               "bubbles",
               "bubbletea",
@@ -612,8 +612,8 @@
             "id": 472937449,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T03:41:06Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T03:22:46Z",
+            "open_issues": 1,
             "owner": "hectcastro",
             "repo": "gh-metrics",
             "stars": 64,
@@ -867,7 +867,7 @@
             "id": 698624657,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-23T06:27:48Z",
+            "last_commit": "2026-11-30T03:38:57Z",
             "open_issues": 1,
             "owner": "sarumaj",
             "repo": "gh-gr",
@@ -2255,7 +2255,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:53:03.803Z",
+    "last_updated": "2026-11-30T04:25:22.459Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of github cli extensions.",
