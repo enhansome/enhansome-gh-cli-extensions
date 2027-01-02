@@ -18,53 +18,53 @@ See all public repositories matching `gh-extension` topic [here](https://github.
 
 ## Git
 
-* [**poi**](https://github.com/seachicken/gh-poi) ⭐ 1,034 | 🐛 13 | 🌐 Go | 📅 2026-11-14 - Safely clean up your local branches.
-* [**branch**](https://github.com/mislav/gh-branch) ⭐ 276 | 🐛 3 | 🌐 Shell | 📅 2024-07-16 - Extension for fuzzy finding, quickly switching between and deleting branches.
+* [**poi**](https://github.com/seachicken/gh-poi) ⭐ 1,042 | 🐛 12 | 🌐 Go | 📅 2026-12-31 - Safely clean up your local branches.
+* [**branch**](https://github.com/mislav/gh-branch) ⭐ 275 | 🐛 3 | 🌐 Shell | 📅 2024-07-16 - Extension for fuzzy finding, quickly switching between and deleting branches.
 * [**clean-branches**](https://github.com/davidraviv/gh-clean-branches) ⭐ 191 | 🐛 1 | 🌐 Shell | 📅 2026-06-19 - Safely delete local branches that have no remotes and no hanging changes.
-* [**tidy**](https://github.com/HaywardMorihara/gh-tidy) ⭐ 65 | 🐛 18 | 🌐 Shell | 📅 2026-08-14 - Extension for tidying your Git workspace.
+* [**tidy**](https://github.com/HaywardMorihara/gh-tidy) ⭐ 64 | 🐛 17 | 🌐 Shell | 📅 2026-12-10 - Extension for tidying your Git workspace.
 * [**subrepo**](https://github.com/teaglebuilt/gh-subrepo) ⭐ 0 | 🐛 10 | 🌐 Go | 📅 2025-11-24 - Extension for managing git submodules
 
 ## Github
 
-* [**dash**](https://github.com/dlvhdr/gh-dash) ⭐ 12,793 | 🐛 113 | 🌐 Go | 📅 2026-11-30 - Extension to display a dashboard of PRs and issues - configurable with a beautiful UI.
-* [**gei**](https://github.com/github/gh-gei) ⭐ 486 | 🐛 219 | 🌐 C# | 📅 2026-11-29 - Extension to help you move your enterprise to GitHub Enterprise Cloud.
-* [**eco**](https://github.com/thatvegandev/gh-eco) ⭐ 485 | 🐛 1 | 🌐 Go | 📅 2026-11-13 - Extension to explore github ecosystem, like github profile, etc.
-* [**token**](https://github.com/Link-/gh-token) ⭐ 428 | 🐛 10 | 🌐 Go | 📅 2026-11-30 - Create an installation access token for a GitHub app from your terminal.
+* [**dash**](https://github.com/dlvhdr/gh-dash) ⭐ 12,873 | 🐛 115 | 🌐 Go | 📅 2026-12-31 - Extension to display a dashboard of PRs and issues - configurable with a beautiful UI.
+* [**gei**](https://github.com/github/gh-gei) ⭐ 493 | 🐛 220 | 🌐 C# | 📅 2026-12-26 - Extension to help you move your enterprise to GitHub Enterprise Cloud.
+* [**eco**](https://github.com/thatvegandev/gh-eco) ⭐ 485 | 🐛 1 | 🌐 Go | 📅 2026-12-18 - Extension to explore github ecosystem, like github profile, etc.
+* [**token**](https://github.com/Link-/gh-token) ⭐ 434 | 🐛 11 | 🌐 Go | 📅 2026-12-21 - Create an installation access token for a GitHub app from your terminal.
 * [**net**](https://github.com/github/gh-net) ⚠️ Archived - Network bridge for [GitHub Codespaces](https://github.com/features/codespaces).
-* [**notify**](https://github.com/meiji163/gh-notify) ⭐ 351 | 🐛 11 | 🌐 Shell | 📅 2026-08-19 - Extension to display GitHub notifications.
+* [**notify**](https://github.com/meiji163/gh-notify) ⭐ 354 | 🐛 11 | 🌐 Shell | 📅 2026-08-19 - Extension to display GitHub notifications.
 * [**actions-cache**](https://github.com/actions/gh-actions-cache) ⚠️ Archived - Extension to manage the GitHub Actions caches being used in a GitHub repository.
-* [**image**](https://github.com/drogers0/gh-image) ⭐ 285 | 🐛 3 | 🌐 Go | 📅 2026-11-04 - Upload local images to GitHub from the terminal, producing user-attachments URLs that work in issues, PRs, and READMEs.
+* [**image**](https://github.com/drogers0/gh-image) ⭐ 288 | 🐛 5 | 🌐 Go | 📅 2026-12-30 - Upload local images to GitHub from the terminal, producing user-attachments URLs that work in issues, PRs, and READMEs.
 * [**profile**](https://github.com/gabe565/gh-profile) ⚠️ Archived - Extension that allows you to use multiple GitHub accounts with the gh cli.
 * [**sql**](https://github.com/KOBA789/gh-sql) ⭐ 132 | 🐛 3 | 🌐 Rust | 📅 2023-06-19 - Query GitHub Projects (beta) with SQL.
-* [**sub-issue**](https://github.com/yahsan2/gh-sub-issue) ⭐ 122 | 🐛 4 | 🌐 Go | 📅 2025-10-28 - Manage sub-issues (child issues) and create hierarchical task structures by linking issues as parent-child relationships.
+* [**sub-issue**](https://github.com/yahsan2/gh-sub-issue) ⭐ 121 | 🐛 4 | 🌐 Go | 📅 2025-10-28 - Manage sub-issues (child issues) and create hierarchical task structures by linking issues as parent-child relationships.
 * [**combine-prs**](https://github.com/rnorth/gh-combine-prs) ⚠️ Archived - An extension for GitHub CLI that combines multiple PRs into one.
 * [**cp**](https://github.com/mislav/gh-cp) ⭐ 111 | 🐛 2 | 🌐 Shell | 📅 2021-11-08 - Extension to copy a file from a GitHub repository locally without cloning the repository.
 * [**projects**](https://github.com/github/gh-projects) ⚠️ Archived - Official extension for managing your github projects.
 * [**user-status**](https://github.com/vilmibm/gh-user-status) ⭐ 86 | 🐛 1 | 🌐 Go | 📅 2022-07-11 - Set and get github user statuses.
 * [**milestone**](https://github.com/valeriobelli/gh-milestone) ⭐ 85 | 🐛 4 | 🌐 Go | 📅 2026-02-15 - GitHub CLI extension for managing milestones.
 * [**label**](https://github.com/heaths/gh-label) ⭐ 67 | 🐛 2 | 🌐 Go | 📅 2022-01-20 - Extension for issue label management.
-* [**bump**](https://github.com/johnmanjiro13/gh-bump) ⭐ 64 | 🐛 13 | 🌐 Go | 📅 2026-11-10 - Extension for bumping version of a repository.
-* [**metrics**](https://github.com/hectcastro/gh-metrics) ⭐ 64 | 🐛 0 | 🌐 Go | 📅 2026-12-02 - Extension that provides summary pull request metrics.
+* [**bump**](https://github.com/johnmanjiro13/gh-bump) ⭐ 64 | 🐛 13 | 🌐 Go | 📅 2026-12-08 - Extension for bumping version of a repository.
+* [**metrics**](https://github.com/hectcastro/gh-metrics) ⭐ 64 | 🐛 0 | 🌐 Go | 📅 2026-12-31 - Extension that provides summary pull request metrics.
 * [**repo-collab**](https://github.com/mislav/gh-repo-collab) ⭐ 58 | 🐛 5 | 🌐 Shell | 📅 2023-07-10 - Extension to manage repository collaborators.
 * [**xplr**](https://github.com/sayanarijit/gh-xplr) ⭐ 55 | 🐛 2 | 🌐 Lua | 📅 2023-05-01 - Explore GitHub repos using xplr via GitHub CLI.
 * [**stars**](https://github.com/aymanbagabas/gh-stars) ⭐ 54 | 🐛 4 | 🌐 Go | 📅 2023-11-06 - GitHub stargazers in your terminal.
 * [**actions-status**](https://github.com/rsese/gh-actions-status) ⭐ 52 | 🐛 1 | 🌐 Go | 📅 2023-05-15 - An extension to view the overall health of an organization's use of actions.
-* [**attach**](https://github.com/sudosubin/gh-attach) ⭐ 45 | 🐛 0 | 🌐 Go | 📅 2026-11-12 - Upload files to GitHub user-attachments and get a URL from the terminal.
+* [**attach**](https://github.com/sudosubin/gh-attach) ⭐ 46 | 🐛 0 | 🌐 Go | 📅 2026-12-31 - Upload files to GitHub user-attachments and get a URL from the terminal.
 * [**look**](https://github.com/LangLangBart/gh-look) ⭐ 19 | 🐛 0 | 🌐 Shell | 📅 2026-07-20 - Interactive gh tool: drop an emoji, write comments, star repositories, etc.
 * [**hook**](https://github.com/lucasmelin/gh-hook) ⭐ 12 | 🐛 0 | 🌐 Go | 📅 2023-03-10 - Extension to easily manage your github repository webhooks.
-* [**ls**](https://github.com/wuwe1/gh-ls) ⭐ 12 | 🐛 1 | 🌐 Shell | 📅 2023-03-09 - GitHub CLI to list contents of GitHub repo.
+* [**ls**](https://github.com/wuwe1/gh-ls) ⚠️ Archived - GitHub CLI to list contents of GitHub repo.
 * [**reaction**](https://github.com/ccoVeille/gh-reaction) ⭐ 12 | 🐛 15 | 🌐 Go | 📅 2026-09-21 - View recent GitHub emoji reactions on your posts and repositories, or someone else's.
-* [**gr**](https://github.com/sarumaj/gh-gr) ⭐ 9 | 🐛 1 | 🌐 Go | 📅 2026-11-30 - Pull, push and check status on multiple GitHub repositories at once.
+* [**gr**](https://github.com/sarumaj/gh-gr) ⭐ 9 | 🐛 1 | 🌐 Go | 📅 2026-12-31 - Pull, push and check status on multiple GitHub repositories at once.
 * [**pulls**](https://github.com/AaronMoat/gh-pulls) ⭐ 6 | 🐛 0 | 🌐 Shell | 📅 2023-03-18 - View all open pull requests you have created.
-* [**watch**](https://github.com/justincampbell/gh-watch) ⭐ 5 | 🐛 2 | 🌐 Go | 📅 2026-10-30 - Watch GitHub resources (PRs, commits, branches) for state changes.
+* [**watch**](https://github.com/justincampbell/gh-watch) ⭐ 5 | 🐛 9 | 🌐 Go | 📅 2026-12-10 - Watch GitHub resources (PRs, commits, branches) for state changes.
 * [**copilot-review**](https://github.com/ChrisCarini/gh-copilot-review) ⭐ 4 | 🐛 0 | 🌐 Shell | 📅 2026-08-12 - Extension to request a [Copilot code review](https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/) on a PR.
 * [**get-asset**](https://github.com/chmouel/gh-get-asset) ⚠️ Archived - Fetch an asset (ie: binary) from a GitHub release.
 * [**org-users**](https://github.com/yermulnik/gh-org-users) ⭐ 4 | 🐛 0 | 🌐 Shell | 📅 2022-07-19 - GH CLI extension to list all GitHub Org users.
 * [**gitignore**](https://github.com/garnertb/gh-gitignore) ⚠️ Archived - Load gitignore files from GitHub into your project.
 * [**label-sync**](https://github.com/scttfrdmn/gh-label-sync) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2025-12-13 - Extension for bulk label management and synchronization from YAML/JSON/CSV files.
 * [**outagedeck**](https://github.com/outagedeck/gh-outagedeck) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2026-08-12 - Check GitHub and cloud/SaaS dependency status from official vendor status feeds.
-* [**pr-todo**](https://github.com/Suree33/gh-pr-todo) ⭐ 1 | 🐛 5 | 🌐 Go | 📅 2026-12-02 - Extract TODO-style comments from pull request diffs.
-* [**dep-risk**](https://github.com/rad1092/gh-dep-risk) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-10-26 - Extension for on-demand npm dependency pull request risk review.
+* [**pr-todo**](https://github.com/Suree33/gh-pr-todo) ⭐ 1 | 🐛 3 | 🌐 Go | 📅 2026-12-30 - Extract TODO-style comments from pull request diffs.
+* [**dep-risk**](https://github.com/rad1092/gh-dep-risk) ⭐ 0 | 🐛 1 | 🌐 Go | 📅 2026-12-31 - Extension for on-demand npm dependency pull request risk review.
 * [**milestone-manager**](https://github.com/scttfrdmn/gh-milestone-manager) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2025-12-13 - Comprehensive milestone management with beautiful formatting, close/reopen commands, and detailed progress tracking.
 
 ## GitHub Education
@@ -77,9 +77,9 @@ See all public repositories matching `gh-extension` topic [here](https://github.
 
 ## Tool
 
-* [**markdown-preview**](https://github.com/yusukebe/gh-markdown-preview) ⭐ 910 | 🐛 9 | 🌐 Go | 📅 2026-11-25 - GitHub CLI extension to preview Markdown looks like GitHub.
-* [**s**](https://github.com/gennaro-tedesco/gh-s) ⭐ 419 | 🐛 1 | 🌐 Go | 📅 2025-08-20 - Search GitHub repositories interactively from the command line.
-* [**f**](https://github.com/gennaro-tedesco/gh-f) ⭐ 400 | 🐛 0 | 🌐 Shell | 📅 2025-09-23 - The ultimate compact fzf gh extension.
+* [**markdown-preview**](https://github.com/yusukebe/gh-markdown-preview) ⭐ 921 | 🐛 9 | 🌐 Go | 📅 2026-11-25 - GitHub CLI extension to preview Markdown looks like GitHub.
+* [**s**](https://github.com/gennaro-tedesco/gh-s) ⭐ 421 | 🐛 1 | 🌐 Go | 📅 2026-12-04 - Search GitHub repositories interactively from the command line.
+* [**f**](https://github.com/gennaro-tedesco/gh-f) ⭐ 402 | 🐛 0 | 🌐 Shell | 📅 2026-12-04 - The ultimate compact fzf gh extension.
 * [**grep**](https://github.com/k1LoW/gh-grep) ⭐ 240 | 🐛 0 | 🌐 Go | 📅 2026-09-29 - Print lines matching a pattern in repositories using GitHub API.
 * [**install**](https://github.com/redraw/gh-install) ⭐ 228 | 🐛 3 | 🌐 Shell | 📅 2025-12-09 - Install GitHub release binaries from the CLI interactively.
 * [**user-stars**](https://github.com/korosuke613/gh-user-stars) ⭐ 187 | 🐛 4 | 🌐 Shell | 📅 2021-11-15 - Extension that displays an interactive list of your github stars.
@@ -91,11 +91,11 @@ See all public repositories matching `gh-extension` topic [here](https://github.
 * [**fzrepo**](https://github.com/sheepla/gh-fzrepo) ⚠️ Archived - Extension for GitHub CLI to browse repositories with fzf.
 * [**releaser**](https://github.com/carlsberg/gh-releaser) ⭐ 25 | 🐛 8 | 🌐 TypeScript | 📅 2022-04-07 - Extension to simplify starting and closing releases in GitFlow-based projects.
 * [**describe**](https://github.com/proudust/gh-describe) ⭐ 23 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-21 - Emulate `git describe --tags` in shallow clone repository.
-* [**difftool**](https://github.com/speedyleion/gh-difftool) ⭐ 21 | 🐛 2 | 🌐 Rust | 📅 2026-12-01 - Launches a difftool to show the differences of a pull request.
+* [**difftool**](https://github.com/speedyleion/gh-difftool) ⭐ 21 | 🐛 3 | 🌐 Rust | 📅 2026-12-26 - Launches a difftool to show the differences of a pull request.
 * [**semver**](https://github.com/koozz/gh-semver) ⚠️ Archived - This GitHub CLI extension can be used determine the semantic version to release.
 * [**timer**](https://github.com/anmalkov/gh-timer) ⭐ 13 | 🐛 1 | 🌐 Shell | 📅 2021-09-18 - Extension that runs a timer or stopwatch.
 * [**gp**](https://github.com/gitpod-io/gh-gp) ⚠️ Archived - Extension to work with GitHub repositories with Gitpod.
-* [**collab-scanner**](https://github.com/nicokosi/gh-collab-scanner) ⭐ 7 | 🐛 1 | 🌐 Go | 📅 2026-11-12 - Extension that displays collaboration-related information about a repository.
+* [**collab-scanner**](https://github.com/nicokosi/gh-collab-scanner) ⭐ 7 | 🐛 1 | 🌐 Go | 📅 2026-12-15 - Extension that displays collaboration-related information about a repository.
 * [**resto**](https://github.com/abdfnx/gh-resto) ⭐ 7 | 🐛 3 | 🌐 Shell | 📅 2022-01-03 - a CLI app to send HTTP and API requests with beautiful TUI.
 * [**workon**](https://github.com/chmouel/gh-workon/) ⚠️ Archived - Create a branch or a commit message from an issue title and assign yourself to it.
 * [**cl**](https://github.com/tmkx/gh-cl) ⭐ 6 | 🐛 0 | 🌐 Go | 📅 2025-09-27 - Get changelog of npm packages fastly.
@@ -107,11 +107,11 @@ See all public repositories matching `gh-extension` topic [here](https://github.
 
 ## Fun
 
-* [**screensaver**](https://github.com/vilmibm/gh-screensaver) ⭐ 216 | 🐛 3 | 🌐 Go | 📅 2022-07-12 - Extension that runs animated terminal "screensavers".
+* [**screensaver**](https://github.com/vilmibm/gh-screensaver) ⭐ 215 | 🐛 3 | 🌐 Go | 📅 2022-07-12 - Extension that runs animated terminal "screensavers".
 * [**graph**](https://github.com/kawarimidoll/gh-graph) ⭐ 143 | 🐛 2 | 🌐 Shell | 📅 2026-09-08 - Display GitHub contribution graph in your terminal.
 * [**ost**](https://github.com/mattn/gh-ost) ⭐ 91 | 🐛 1 | 🌐 Shell | 📅 2021-08-29 - Extension to meet ghost, boo!
 * [**userfetch**](https://github.com/sheepla/gh-userfetch) ⚠️ Archived - Extension for GitHub CLI to show your GitHub profile.
-* [**contribs**](https://github.com/mintarchit/gh-contribs) ⭐ 68 | 🐛 6 | 🌐 Shell | 📅 2024-12-28 - Show Github contribution graph via cli
+* [**contribs**](https://github.com/mintarchit/gh-contribs) ⭐ 67 | 🐛 6 | 🌐 Shell | 📅 2024-12-28 - Show Github contribution graph via cli
 * [**contrib**](https://github.com/mislav/gh-contrib) ⭐ 55 | 🐛 0 | 🌐 Shell | 📅 2026-01-03 - Extension to render your contribution graph in the terminal.
 * [**oblique**](https://github.com/vilmibm/gh-oblique) ⭐ 19 | 🐛 1 | 🌐 Go | 📅 2022-07-11 - Extension that prints one of the oblique strategies.
 * [**bofh**](https://github.com/fundor333/gh-bofh) ⭐ 15 | 🐛 1 | 🌐 Shell | 📅 2021-08-27 - Because you need a BOFH inside GH.
@@ -120,4 +120,4 @@ See all public repositories matching `gh-extension` topic [here](https://github.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
